@@ -2,10 +2,6 @@
 
 A personal engineering learning journal documenting my journey through **Software Engineering, Systems Programming, Embedded Engineering, and Real-Time Audio Processing**.
 
-I'm a Software Engineering undergraduate at **SLTC Research University**, balancing university studies with professional experience in application support and banking technology.
-
-This repository tracks my learning, technical development, practical exercises, engineering experiments, and progress from **October 2026 to September 2028**.
-
 ## 🎯 Learning Direction
 
 My goal is to develop strong software and systems engineering foundations before specializing in **Embedded Systems and Real-Time Audio Engineering**.
