@@ -1,5 +1,6 @@
 from pathlib import Path
 
+
 # custom exception
 class ConfigurationError(Exception):
     pass
@@ -9,10 +10,10 @@ def load_database_port(filename: Path) -> int:
         with open(filename, 'r', encoding='utf-8') as f:
             content = f.read().strip()
             return int(content)
-    except FileNotFoundError as e:
+    except FileNotFoundError:
         raise ConfigurationError(f"Configuration file '{filename}' is missing!") from None
     except ValueError as e:
-        raise ConfigurationError(f"Configuration file contains invalid non-numerical port data.") from e
+        raise ConfigurationError("Configuration file contains invalid non-numerical port data.") from e
 
 if __name__ == '__main__':
     # get the perent directy where this script is saved

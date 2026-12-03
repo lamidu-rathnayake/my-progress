@@ -6,6 +6,7 @@
 import pytest
 from user_auth import InvalidCredentialsError, login
 
+
 def test_login_success():
     result = login("admin", "password123")
     assert result == "Welcome, admin!"

@@ -2,7 +2,7 @@
 
 print("Days\tTopics\tExerciess")
 print("Days\nTopics\nExerciess")
-print("Days\Topics\Exerciess")
+print(r"Days\Topics\Exerciess")
 print("Days\\TopicsExerciess")
 print("Days\'Topics\"Exerciess")
 
@@ -22,8 +22,8 @@ print("the following are python libraries: %s" % (python_libraries))
 
 
 # string formatting technique 2 ->    "{} {} {}".format(a, b, c)  
-print("{} + {} = {}".format(2, 4, (2+4)))
-print("the value is {:.2f}".format(23.343))
+print(f"{2} + {4} = {2+4}")
+print(f"the value is {23.343:.2f}")
 
 
 # stirng formatting technique 3 ->    f"{variable or the value} {} {} {}..]"

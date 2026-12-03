@@ -1,7 +1,8 @@
 # cheking the time consumption between list and set
 from timeit import timeit
+
 mylist = [12,12,3,3,2,23,1,2,5,1,2,9,1]
-myset = {12,12,3,3,2,23,1,2,5,1,2,9,1}
+myset = {12,3,2,23,1,5,9}
 mytuple = (12,12,3,3,2,23,1,2,5,1,2,9,1)
 x = 5
 
